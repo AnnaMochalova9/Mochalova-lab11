@@ -1,0 +1,8 @@
+def binar(list, x):
+    left = 0
+    right = len(list) - 1
+    while left <= right:
+        centr = (left + right) // 2
+        if list[centr] == x:
+            return True
+        elif list[centr] < x:
