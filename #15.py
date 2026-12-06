@@ -6,3 +6,7 @@ def binar(list, x):
         if list[centr] == x:
             return True
         elif list[centr] < x:
+            left = centr + 1
+        else:
+            right = centr - 1
+    return False
